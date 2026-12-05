@@ -1,0 +1,281 @@
+// PhotoCraft Pro Studio Theme for Aqua Browser
+
+dark {
+	var bg_deep    = #1b1b1e
+	var bg_canvas  = #1f1f22
+	var bg_bar     = #2b2b2f
+	var bg_panel   = #26262a
+	var bg_surface = #313136
+	var bg_field   = #1d1d20
+	var bg_hover   = #3a3a40
+	var bg_press   = #45454d
+	var bg_active  = #3b3d44
+	var border     = #3c3c42
+	var border_hi  = #50505a
+	var ink        = #e6e7ea
+	var muted      = #989ba3
+	var accent     = #2f7bf5
+	var accent_hi  = #4990ff
+	var accent_dk  = #1f5ec2
+}
+
+light {
+	var bg_deep    = #d8dbe0
+	var bg_canvas  = #cfd3d9
+	var bg_bar     = #eceef1
+	var bg_panel   = #f3f4f6
+	var bg_surface = #e2e5ea
+	var bg_field   = #ffffff
+	var bg_hover   = #dadde3
+	var bg_press   = #cdd1d9
+	var bg_active  = #d3dff4
+	var border     = #c5c9d1
+	var border_hi  = #a8aeb8
+	var ink        = #1e2024
+	var muted      = #5c626d
+	var accent     = #2468d6
+	var accent_hi  = #367be8
+	var accent_dk  = #1a52ad
+}
+
+page {
+	background = var(bg_deep)
+	padding    = 0
+	gap        = 0
+}
+
+text {
+	font-family = "Noto Sans"
+	font-size   = 11
+	text        = var(ink)
+}
+
+button {
+	font-family   = "Noto Sans"
+	font-size     = 11
+	text          = var(ink)
+	background    = var(bg_surface)
+	border        = var(border)
+	border-width  = 1px
+	corner-radius = 4
+	focus-border  = var(accent)
+
+	hover {
+		background = var(bg_hover)
+		border     = var(border_hi)
+	}
+	press {
+		background = var(bg_press)
+	}
+}
+
+popup {
+	background    = var(bg_panel)
+	border        = var(border_hi)
+	border-width  = 1px
+	corner-radius = 6
+}
+
+"menubar" {
+	background = var(bg_bar)
+	border     = var(border)
+}
+
+"menu-btn" {
+	background    = #00000000
+	border-width  = 0
+	corner-radius = 3
+	font-size     = 11
+	text          = var(ink)
+
+	hover {
+		background = var(bg_hover)
+	}
+	press {
+		background = var(bg_press)
+	}
+}
+
+"menu-item" {
+	background    = #00000000
+	border-width  = 0
+	corner-radius = 3
+	font-size     = 11
+	text          = var(ink)
+
+	hover {
+		background = var(accent)
+		text       = #ffffff
+	}
+	press {
+		background = var(accent_dk)
+		text       = #ffffff
+	}
+}
+
+"options-bar" {
+	background = var(bg_panel)
+	border     = var(border)
+}
+
+"tab-bar" {
+	background = var(bg_deep)
+}
+
+"doc-tab" {
+	background    = var(bg_panel)
+	border        = var(border)
+	border-width  = 1px
+	corner-radius = 4
+	font-size     = 11
+	text          = var(muted)
+
+	hover {
+		background = var(bg_surface)
+		text       = var(ink)
+	}
+}
+
+"doc-tab-active" {
+	background    = var(bg_surface)
+	border        = var(border_hi)
+	border-width  = 1px
+	corner-radius = 4
+	font-size     = 11
+	font-weight   = 600
+	text          = var(ink)
+}
+
+"dock-panel" {
+	background = var(bg_panel)
+	border     = var(border)
+}
+
+"dock-header" {
+	background = var(bg_bar)
+}
+
+"dock-tab" {
+	background    = #00000000
+	border-width  = 0
+	corner-radius = 3
+	font-size     = 11
+	text          = var(muted)
+
+	hover {
+		background = var(bg_hover)
+		text       = var(ink)
+	}
+}
+
+"dock-tab-active" {
+	background    = var(bg_surface)
+	border        = var(border)
+	border-width  = 1px
+	corner-radius = 3
+	font-size     = 11
+	font-weight   = 600
+	text          = var(ink)
+}
+
+"section-label" {
+	font-size   = 10
+	font-weight = 700
+	text        = var(muted)
+}
+
+"muted-text" {
+	font-size = 10
+	text      = var(muted)
+}
+
+"mono-text" {
+	font-family = "Courier Prime"
+	font-size   = 11
+	text        = var(ink)
+}
+
+"accent-btn" {
+	background    = var(accent)
+	border        = var(accent_hi)
+	border-width  = 1px
+	corner-radius = 4
+	font-size     = 11
+	font-weight   = 600
+	text          = #ffffff
+
+	hover {
+		background = var(accent_hi)
+	}
+	press {
+		background = var(accent_dk)
+	}
+}
+
+"quiet-btn" {
+	background    = #00000000
+	border-width  = 0
+	corner-radius = 3
+	font-size     = 11
+	text          = var(ink)
+
+	hover {
+		background = var(bg_hover)
+	}
+	press {
+		background = var(bg_press)
+	}
+}
+
+"active-pill" {
+	background    = var(accent)
+	border        = var(accent_hi)
+	border-width  = 1px
+	corner-radius = 4
+	font-size     = 11
+	font-weight   = 600
+	text          = #ffffff
+
+	hover {
+		background = var(accent_hi)
+	}
+}
+
+"layer-row" {
+	background    = var(bg_panel)
+	border        = var(border)
+	border-width  = 1px
+	corner-radius = 3
+	text          = var(ink)
+
+	hover {
+		background = var(bg_surface)
+	}
+}
+
+"layer-row-selected" {
+	background    = var(bg_active)
+	border        = var(accent)
+	border-width  = 1px
+	corner-radius = 3
+	text          = var(ink)
+}
+
+"status-bar" {
+	background = var(bg_bar)
+}
+
+"dialog-panel" {
+	background = var(bg_panel)
+	border     = var(border_hi)
+}
+
+"field" {
+	background    = var(bg_field)
+	border        = var(border)
+	border-width  = 1px
+	corner-radius = 4
+	font-size     = 11
+	text          = var(ink)
+	focus-border  = var(accent)
+}
