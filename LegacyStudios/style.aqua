@@ -1,0 +1,148 @@
+// ==================================================
+// LegacyStudios — Windows 98 Dark (ReDox Palette)
+// Font: PxPlus IBM BIOS (IBM Terminal Console)
+// ==================================================
+
+var desktop      = #000000
+var panel        = #121212
+var face         = #1C1C1C
+var face_hover   = #292929
+var face_select  = #3B3B3B
+var ink          = #FFFFFF
+var muted        = #D7D7D7
+var stroke       = #B8B8B8
+var active_edge  = #E0E0E0
+var bevel_shadow = #6E6E6E
+
+page {
+	background = var(desktop)
+	padding    = 0
+	gap        = 0
+}
+
+text {
+	font-file = "ibm-bios/PxPlus_IBM_BIOS.ttf"
+	font-size = 10
+	text      = var(ink)
+}
+
+button {
+	font-file     = "ibm-bios/PxPlus_IBM_BIOS.ttf"
+	font-size     = 10
+	text          = var(ink)
+	background    = var(face)
+	border        = var(stroke)
+	border-width  = 1px
+	corner-radius = 0
+	focus-border  = var(active_edge)
+
+	hover {
+		background = var(face_hover)
+		border     = var(active_edge)
+	}
+	press {
+		background = var(face_select)
+		border     = var(ink)
+	}
+}
+
+"win98-window" {
+	background    = var(panel)
+	border        = var(stroke)
+	border-width  = 1px
+	corner-radius = 0
+}
+
+"win98-caption" {
+	background    = var(desktop)
+	border        = var(stroke)
+	border-width  = 1px
+	corner-radius = 0
+}
+
+"win98-caption-title" {
+	font-file = "ibm-bios/PxPlus_IBM_BIOS.ttf"
+	font-size = 11
+	text      = var(ink)
+}
+
+"win98-toolbar" {
+	background    = var(panel)
+	border        = var(bevel_shadow)
+	border-width  = 1px
+	corner-radius = 0
+}
+
+"win98-panel" {
+	background    = var(panel)
+	border        = var(stroke)
+	border-width  = 1px
+	corner-radius = 0
+}
+
+"win98-taskbar" {
+	background    = var(face)
+	border        = var(ink)
+	border-width  = 1px
+	corner-radius = 0
+}
+
+"win98-well" {
+	background    = var(desktop)
+	border        = var(bevel_shadow)
+	border-width  = 1px
+	corner-radius = 0
+}
+
+"win98-btn-active" {
+	font-file     = "ibm-bios/PxPlus_IBM_BIOS.ttf"
+	font-size     = 10
+	text          = var(ink)
+	background    = var(face_hover)
+	border        = var(active_edge)
+	border-width  = 1px
+	corner-radius = 0
+	focus-border  = var(ink)
+
+	hover {
+		background = var(face_select)
+		border     = var(ink)
+	}
+	press {
+		background = var(face_select)
+		border     = var(ink)
+	}
+}
+
+"win98-btn-win" {
+	font-file     = "ibm-bios/PxPlus_IBM_BIOS.ttf"
+	font-size     = 9
+	text          = var(ink)
+	background    = var(face)
+	border        = var(stroke)
+	border-width  = 1px
+	corner-radius = 0
+	focus-border  = var(active_edge)
+
+	hover {
+		background = var(face_hover)
+		border     = var(active_edge)
+	}
+	press {
+		background = var(face_select)
+		border     = var(ink)
+	}
+}
+
+"win98-muted" {
+	font-file = "ibm-bios/PxPlus_IBM_BIOS.ttf"
+	font-size = 9
+	text      = var(muted)
+}
+
+"win98-error" {
+	font-file = "ibm-bios/PxPlus_IBM_BIOS.ttf"
+	font-size = 10
+	text      = #FFFFFF
+	background = var(face_select)
+}
